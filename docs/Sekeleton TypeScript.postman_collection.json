@@ -1,0 +1,4030 @@
+{
+  "info": {
+    "_postman_id": "a205d067-42aa-4d68-8bcb-2c1333b64106",
+    "name": "Sekeleton TypeScript",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "30569788",
+    "_collection_link": "https://go.postman.co/collection/30569788-a205d067-42aa-4d68-8bcb-2c1333b64106?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Auth",
+          "item": [
+            {
+              "name": "register",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "name",
+                      "value": "Alfian Yulianto",
+                      "type": "text",
+                      "uuid": "2af6b447-a616-405a-8c92-0a327fb68d91"
+                    },
+                    {
+                      "key": "email",
+                      "value": "alfianyulianto36@gmail.com",
+                      "type": "text",
+                      "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                    },
+                    {
+                      "key": "password",
+                      "value": "rahasia",
+                      "type": "text",
+                      "uuid": "a85a4275-859b-4c6b-8dba-79f5e9769e6d"
+                    },
+                    {
+                      "key": "confirm_password",
+                      "type": "text",
+                      "uuid": "267de129-b95a-42ad-8329-81f89a7ab515",
+                      "value": "rahasia"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/auth/register",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "register"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "register",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "name",
+                          "value": "Alfian Yulianto",
+                          "type": "text",
+                          "uuid": "2af6b447-a616-405a-8c92-0a327fb68d91"
+                        },
+                        {
+                          "key": "email",
+                          "value": "alfianyulianto36@gmail.com",
+                          "type": "text",
+                          "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                        },
+                        {
+                          "key": "password",
+                          "value": "rahasia",
+                          "type": "text",
+                          "uuid": "a85a4275-859b-4c6b-8dba-79f5e9769e6d"
+                        },
+                        {
+                          "key": "confirm_password",
+                          "value": "rahasia",
+                          "type": "text",
+                          "uuid": "267de129-b95a-42ad-8329-81f89a7ab515"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/register",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "register"
+                      ]
+                    }
+                  },
+                  "status": "Created",
+                  "code": 201,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "RateLimit-Policy",
+                      "value": "5;w=900"
+                    },
+                    {
+                      "key": "RateLimit-Limit",
+                      "value": "5"
+                    },
+                    {
+                      "key": "RateLimit-Remaining",
+                      "value": "0"
+                    },
+                    {
+                      "key": "RateLimit-Reset",
+                      "value": "1"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "303"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"12f-YjVTOUxgjmFmJEB5SqCevsfpfFE\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Wed, 18 Mar 2026 00:52:52 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Success register new user\",\n    \"data\": {\n        \"id\": \"ef5bc9fc-afcd-45a4-911a-f88d099f42da\",\n        \"name\": \"Alfian Yulianto\",\n        \"email\": \"alfianyulianto36@gmail.com\",\n        \"avatar\": null,\n        \"phone\": null,\n        \"is_active\": true,\n        \"last_login_at\": null,\n        \"role\": \"User\",\n        \"created_at\": \"2026-03-18 07:52:52\",\n        \"updated_at\": \"2026-03-18 07:52:52\",\n        \"deleted_at\": null\n    }\n}"
+                },
+                {
+                  "name": "rate limit",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "name",
+                          "value": "Alfian Yulianto",
+                          "type": "text",
+                          "uuid": "39418a76-1669-4a2b-9f41-aa36f2da59c0"
+                        },
+                        {
+                          "key": "email",
+                          "value": "alfianyulianto36@gmail.com",
+                          "type": "text",
+                          "uuid": "2d809aca-6b5e-4ba7-9250-e02bae7b73c4"
+                        },
+                        {
+                          "key": "password",
+                          "value": "rahasia",
+                          "type": "text",
+                          "uuid": "749887c9-dfaf-467f-8531-e34aeaa07a58"
+                        },
+                        {
+                          "key": "confirm_password",
+                          "value": "rahasia",
+                          "type": "text",
+                          "uuid": "79349142-7432-4f79-8990-448aee62aedd"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/register",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "register"
+                      ]
+                    }
+                  },
+                  "status": "Too Many Requests",
+                  "code": 429,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "RateLimit-Policy",
+                      "value": "5;w=900"
+                    },
+                    {
+                      "key": "RateLimit-Limit",
+                      "value": "5"
+                    },
+                    {
+                      "key": "RateLimit-Remaining",
+                      "value": "0"
+                    },
+                    {
+                      "key": "RateLimit-Reset",
+                      "value": "689"
+                    },
+                    {
+                      "key": "Retry-After",
+                      "value": "689"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "94"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"5e-X9d+YR+XlWRuqn/F+PQfyC4Yb68\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 14:25:32 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"To many requests for register, please try again later\"\n}"
+                },
+                {
+                  "name": "validation error",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "name",
+                          "value": "Alfian Yulianto",
+                          "type": "text",
+                          "uuid": "2af6b447-a616-405a-8c92-0a327fb68d91"
+                        },
+                        {
+                          "key": "email",
+                          "value": "alfianyulianto36@gmail.com",
+                          "type": "text",
+                          "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                        },
+                        {
+                          "key": "password",
+                          "value": "rahasia",
+                          "type": "text",
+                          "uuid": "a85a4275-859b-4c6b-8dba-79f5e9769e6d",
+                          "disabled": true
+                        },
+                        {
+                          "key": "confirm_password",
+                          "value": "rahasia",
+                          "type": "text",
+                          "uuid": "267de129-b95a-42ad-8329-81f89a7ab515",
+                          "disabled": true
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/register",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "register"
+                      ]
+                    }
+                  },
+                  "status": "Bad Request",
+                  "code": 400,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "RateLimit-Policy",
+                      "value": "5;w=900"
+                    },
+                    {
+                      "key": "RateLimit-Limit",
+                      "value": "5"
+                    },
+                    {
+                      "key": "RateLimit-Remaining",
+                      "value": "3"
+                    },
+                    {
+                      "key": "RateLimit-Reset",
+                      "value": "844"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "179"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"b3-Leoc5arA0lGU/gy+yKJi+2zKtEQ\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 14:37:48 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Validation error\",\n    \"errors\": {\n        \"password\": [\n            \"Invalid input: expected string, received undefined\"\n        ],\n        \"confirm_password\": [\n            \"Invalid input: expected string, received undefined\"\n        ]\n    }\n}"
+                }
+              ]
+            },
+            {
+              "name": "login",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "exec": [
+                      "var jsonData = pm.response.json();\r",
+                      "pm.environment.set(\"token\", jsonData.data.access_token);\r",
+                      "pm.environment.set(\"refresh_token\", jsonData.data.refresh_token);\r",
+                      ""
+                    ],
+                    "type": "text/javascript",
+                    "packages": {},
+                    "requests": {}
+                  }
+                }
+              ],
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "type": "text",
+                    "disabled": true
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "email",
+                      "value": "alfianyulianto36@gmail.com",
+                      "type": "text",
+                      "uuid": "d5982cae-4108-45c9-bf31-9a37252c8f74"
+                    },
+                    {
+                      "key": "password",
+                      "value": "rahasia",
+                      "type": "text",
+                      "uuid": "63804942-bc21-4d4a-a441-f32bf7bd6201"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/auth/login",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "login"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "login",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "email",
+                          "value": "alfianyulianto36@gmail.com",
+                          "type": "text",
+                          "uuid": "d5982cae-4108-45c9-bf31-9a37252c8f74"
+                        },
+                        {
+                          "key": "password",
+                          "value": "rahasia",
+                          "type": "text",
+                          "uuid": "63804942-bc21-4d4a-a441-f32bf7bd6201"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/login",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "login"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "RateLimit-Policy",
+                      "value": "10;w=900"
+                    },
+                    {
+                      "key": "RateLimit-Limit",
+                      "value": "10"
+                    },
+                    {
+                      "key": "RateLimit-Remaining",
+                      "value": "9"
+                    },
+                    {
+                      "key": "RateLimit-Reset",
+                      "value": "900"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "1392"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"570-90aTjjMc61AtzKb/Jze5fIzaRNI\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 14:36:53 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Success login user\",\n    \"data\": {\n        \"access_token\": \"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImE3NjUzOGIxLTE1OTMtNDU4NC1iNTZlLWNlNzNjYjQxMTFkOCIsInJvbGUiOiJVc2VyIiwiand0aWQiOiI4OGQ4YWM3Ny0yYjJkLTRiNDUtOTcwNS01OTg3MTkxMDdlYTIiLCJ0eXBlIjoiYWNjZXNzX3Rva2VuIiwiaWF0IjoxNzc0NTE3MjkxLCJleHAiOjE3NzQ1MjA4OTEsImp0aSI6Ijg4ZDhhYzc3LTJiMmQtNGI0NS05NzA1LTU5ODcxOTEwN2VhMiJ9.J7PmgVigHKtdRDKXNjt6Ksx6M6xI6RwkOhxjCh52X_etSpmA0ZHn7O5CGX7OOwRDFTou3rnP3wJIQ0PQsNOXcf-7NDbubj2rBEnm6fs4FEcEPFe764lazJMH-nvskEdbxkdXDKMe_y8nn--0aY9mNDNYoggIG_XIUVPNwReL6wFxoHCGg3fIOHESzdYoX9wg6hS-PabjH_voGxGcI1Pu4Pj_PbG4mT8OSDaxQS-p1BinhPVn-BYAKgzjLezJFG_lLA8bzvQmcM3IpULM2vrs3MxteC78-ebPnb--myEUPgXYoIC5qjRopRvM4PP6bmmrR-h_d9WRxeCn5dywnqG9aA\",\n        \"refresh_token\": \"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImE3NjUzOGIxLTE1OTMtNDU4NC1iNTZlLWNlNzNjYjQxMTFkOCIsInJvbGUiOiJVc2VyIiwiand0aWQiOiI4OGQ4YWM3Ny0yYjJkLTRiNDUtOTcwNS01OTg3MTkxMDdlYTIiLCJ0eXBlIjoicmVmcmVzaF90b2tlbiIsImlhdCI6MTc3NDUxNzI5MSwiZXhwIjoxNzc1MTIyMDkxLCJqdGkiOiI4OGQ4YWM3Ny0yYjJkLTRiNDUtOTcwNS01OTg3MTkxMDdlYTIifQ.AB6DFsOhXVnE8k6od_ueNL7S4rvMVShWL53doMrHtwn-xg-CfltzPGgeQ3dravcVxIIhqschkfRkId2hYmD42ES9RjahNYt11C6159xJKoPcRXpbM4ilCUrUoSNPcxrH9DxeH0kzUC1XftLS6Oga2iOxHtBU0dzWtecg_OnA0iWT_CgXLBMU-aDqEx3tHk7apZY84Ym3XCAC0DJcB8qYbP_PYB9abAiEchYRaFzQPjBplSYNGeMOGTD9lMM_FnGrtGP49R_Ty7kM6wUt1Ar6VBaD02W3fkk7IUpmRaf60DbuimivHpZUVS1Wucl1Ehm_OxQFaUNPwI1v2JJNWPkDzw\"\n    }\n}"
+                },
+                {
+                  "name": "login (superadmin)",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "email",
+                          "value": "superadmin@mail.com",
+                          "type": "text",
+                          "uuid": "d5982cae-4108-45c9-bf31-9a37252c8f74"
+                        },
+                        {
+                          "key": "password",
+                          "value": "superadmin@mail.com",
+                          "type": "text",
+                          "uuid": "63804942-bc21-4d4a-a441-f32bf7bd6201"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/login",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "login"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "RateLimit-Policy",
+                      "value": "10;w=900"
+                    },
+                    {
+                      "key": "RateLimit-Limit",
+                      "value": "10"
+                    },
+                    {
+                      "key": "RateLimit-Remaining",
+                      "value": "9"
+                    },
+                    {
+                      "key": "RateLimit-Reset",
+                      "value": "900"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "1408"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"580-NhlaW03SIlvyx25pS+kru9oDHgo\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sun, 29 Mar 2026 11:47:15 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Success login user\",\n    \"data\": {\n        \"access_token\": \"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjhjN2ZhYzFhLTg2ODQtNDk2YS1hZDRiLTlmN2E4NjA1ZWNlZCIsInJvbGUiOiJTdXBlckFkbWluIiwiand0aWQiOiI0ZjA1YzgxMC0xNDJkLTQwZTEtOGQ1MC02MTQxMmU5MzQ5NDEiLCJ0eXBlIjoiYWNjZXNzX3Rva2VuIiwiaWF0IjoxNzc0Nzg0ODM1LCJleHAiOjE3NzQ3ODg0MzUsImp0aSI6IjRmMDVjODEwLTE0MmQtNDBlMS04ZDUwLTYxNDEyZTkzNDk0MSJ9.PAOQXcatG8ikUHqrFo3KHKG9WSoLyD6D_8F3owdK98bm2zZUks80tPzVJ3O69O5n32HfjJKs1bvuGkaexpKnJi1GIvdToo1vTLM5Nj2NTVVBEVFw3m_mbXbovHvLHWFZ__h8nfC1xbPBjzjq_6CRXPxE1uYxE2-NX1eSGcaglOXiYxJZdxDURDDspjVa7Ztlv8MhE7sMZ5QgBUmQyois4TpLKqZ91le8e4qinuVYAeRsLrdxmPe0y97HphceRGzaZRDbeYpXqftwR6VBmpe6dgvkawHTErCClvwuPwmgsQ13ZdDKYUVr9RQa4orJPhxT9co1ZMj5JLZhhoBCrFz7SQ\",\n        \"refresh_token\": \"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjhjN2ZhYzFhLTg2ODQtNDk2YS1hZDRiLTlmN2E4NjA1ZWNlZCIsInJvbGUiOiJTdXBlckFkbWluIiwiand0aWQiOiI0ZjA1YzgxMC0xNDJkLTQwZTEtOGQ1MC02MTQxMmU5MzQ5NDEiLCJ0eXBlIjoicmVmcmVzaF90b2tlbiIsImlhdCI6MTc3NDc4NDgzNSwiZXhwIjoxNzc1Mzg5NjM1LCJqdGkiOiI0ZjA1YzgxMC0xNDJkLTQwZTEtOGQ1MC02MTQxMmU5MzQ5NDEifQ.KySJKn8H-d1AlUgl0EvSaFgBduCUoxBllLtiDg3Gg1UBK1Quf_7cpC_QcMB7TAQJ0hSQT4TeCfVAC8aOQKK18mlhxU098ZONC6muTBJX67Xd0Oc5oRl6wcqN0OwLRMjsoZ9cBW2yybaIQsC1aAhMhnW4Tr3TxgtNKxt-bA6Gd2yTh8O31UfUK6XO_Fh464fr8b42S5fCeJhR2XGgA42VMYPoN7U0bOL7TqnJLPCKaoiKLxr8VJ5LuIUyIfSU_7QmQMpHVVHxrSME5qKjqkZJu9q9HfHAO3V3Vawunf9XlzKMGtd9JbzbzXiIfQ0clGdfTJJTIFuZB4jDlhwFCJsufw\"\n    }\n}"
+                },
+                {
+                  "name": "rate limit",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json",
+                        "type": "text"
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "email",
+                          "value": "alfianyulianto@gmail.com",
+                          "type": "text",
+                          "uuid": "d5982cae-4108-45c9-bf31-9a37252c8f74"
+                        },
+                        {
+                          "key": "password",
+                          "value": "rahasia",
+                          "type": "text",
+                          "uuid": "63804942-bc21-4d4a-a441-f32bf7bd6201"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/login",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "login"
+                      ]
+                    }
+                  },
+                  "status": "Too Many Requests",
+                  "code": 429,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "RateLimit-Policy",
+                      "value": "10;w=900"
+                    },
+                    {
+                      "key": "RateLimit-Limit",
+                      "value": "10"
+                    },
+                    {
+                      "key": "RateLimit-Remaining",
+                      "value": "0"
+                    },
+                    {
+                      "key": "RateLimit-Reset",
+                      "value": "126"
+                    },
+                    {
+                      "key": "Retry-After",
+                      "value": "126"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "91"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"5b-oYyrGFKxfZ86/wNP7ntz7IOVoIU\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 14 Mar 2026 22:51:37 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"To many requests for login, please try again later\"\n}"
+                },
+                {
+                  "name": "validation error",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "email",
+                          "value": "",
+                          "type": "text",
+                          "uuid": "d5982cae-4108-45c9-bf31-9a37252c8f74"
+                        },
+                        {
+                          "key": "password",
+                          "value": "",
+                          "type": "text",
+                          "uuid": "63804942-bc21-4d4a-a441-f32bf7bd6201"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/login",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "login"
+                      ]
+                    }
+                  },
+                  "status": "Bad Request",
+                  "code": 400,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "RateLimit-Policy",
+                      "value": "10;w=900"
+                    },
+                    {
+                      "key": "RateLimit-Limit",
+                      "value": "10"
+                    },
+                    {
+                      "key": "RateLimit-Remaining",
+                      "value": "8"
+                    },
+                    {
+                      "key": "RateLimit-Reset",
+                      "value": "888"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "192"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"c0-sxHMHu5onvWczlkiCmfGlpWtPPY\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 04 Apr 2026 16:39:04 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Validation error\",\n    \"errors\": {\n        \"email\": [\n            \"Invalid email address\",\n            \"Too small: expected string to have >=6 characters\"\n        ],\n        \"password\": [\n            \"Too small: expected string to have >=6 characters\"\n        ]\n    }\n}"
+                },
+                {
+                  "name": "failed",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "email",
+                          "value": "alfianyulianto36@gmail.com",
+                          "type": "text",
+                          "uuid": "d5982cae-4108-45c9-bf31-9a37252c8f74"
+                        },
+                        {
+                          "key": "password",
+                          "value": "rahasia123",
+                          "type": "text",
+                          "uuid": "63804942-bc21-4d4a-a441-f32bf7bd6201"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/login",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "login"
+                      ]
+                    }
+                  },
+                  "status": "Unauthorized",
+                  "code": 401,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "RateLimit-Policy",
+                      "value": "10;w=900"
+                    },
+                    {
+                      "key": "RateLimit-Limit",
+                      "value": "10"
+                    },
+                    {
+                      "key": "RateLimit-Remaining",
+                      "value": "8"
+                    },
+                    {
+                      "key": "RateLimit-Reset",
+                      "value": "894"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "67"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"43-tE3VyZgYp/0Gn7iXHvi5KSWomBM\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Thu, 26 Mar 2026 04:20:58 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [
+                    {
+                      "expires": "Invalid Date",
+                      "domain": "",
+                      "path": ""
+                    }
+                  ],
+                  "body": "{\n    \"message\": \"Email or Password is incorrect\"\n}"
+                }
+              ]
+            },
+            {
+              "name": "check availability email",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/auth/check-email",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "check-email"
+                  ],
+                  "query": [
+                    {
+                      "key": "email",
+                      "value": "alfianyulianto36@gmail.com",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "check availability email",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/check-email?email=alfianyulianto36@gmail.com",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "check-email"
+                      ],
+                      "query": [
+                        {
+                          "key": "email",
+                          "value": "alfianyulianto36@gmail.com"
+                        }
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "RateLimit-Policy",
+                      "value": "30;w=900"
+                    },
+                    {
+                      "key": "RateLimit-Limit",
+                      "value": "30"
+                    },
+                    {
+                      "key": "RateLimit-Remaining",
+                      "value": "1"
+                    },
+                    {
+                      "key": "RateLimit-Reset",
+                      "value": "98"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "75"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"4b-Jxjw1ZT7j8vvySOSKINu4Nh+JxM\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 14:35:22 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [
+                    {
+                      "expires": "Invalid Date",
+                      "domain": "",
+                      "path": ""
+                    }
+                  ],
+                  "body": "{\n    \"message\": \"Success check availability email\",\n    \"data\": {\n        \"availability\": false\n    }\n}"
+                },
+                {
+                  "name": "validation error",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/check-email",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "check-email"
+                      ]
+                    }
+                  },
+                  "status": "Bad Request",
+                  "code": 400,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "RateLimit-Policy",
+                      "value": "30;w=900"
+                    },
+                    {
+                      "key": "RateLimit-Limit",
+                      "value": "30"
+                    },
+                    {
+                      "key": "RateLimit-Remaining",
+                      "value": "0"
+                    },
+                    {
+                      "key": "RateLimit-Reset",
+                      "value": "51"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "104"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"68-7cSo7m59df+Fnx3w7ugOz7bJbRc\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 14:36:09 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Validation error\",\n    \"errors\": {\n        \"email\": [\n            \"Invalid input: expected string, received undefined\"\n        ]\n    }\n}"
+                }
+              ]
+            },
+            {
+              "name": "request reset password",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "multipart/form-data",
+                    "type": "text",
+                    "disabled": true
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "email",
+                      "value": "alfianyulianto36@gmail.com",
+                      "type": "text",
+                      "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/auth/request-reset-password",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "request-reset-password"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "request reset password",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "email",
+                          "value": "alfianyulianto@gmail.com",
+                          "type": "text",
+                          "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/request-reset-password",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "request-reset-password"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "73"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"49-/ornxklVuErh6BE9IqiQ36aO9Hc\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 15:21:57 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Password reset request successful. Please check your email.\"\n}"
+                },
+                {
+                  "name": "validation error",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "email",
+                          "value": "",
+                          "type": "text",
+                          "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/request-reset-password",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "request-reset-password"
+                      ]
+                    }
+                  },
+                  "status": "Bad Request",
+                  "code": 400,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "127"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"7f-rAZZzJzUnUTYPslmFwXDrQ/riRw\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 15:20:32 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Validation error\",\n    \"errors\": {\n        \"email\": [\n            \"Invalid email address\",\n            \"Too small: expected string to have >=1 characters\"\n        ]\n    }\n}"
+                },
+                {
+                  "name": "failed",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "email",
+                          "value": "alfianyulianto36@gmail.com",
+                          "type": "text",
+                          "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/request-reset-password",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "request-reset-password"
+                      ]
+                    }
+                  },
+                  "status": "Not Found",
+                  "code": 404,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "57"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"39-0HMQNcE8+GPu0aZyE51flVD0LTM\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 15:20:58 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Email is not registered\"\n}"
+                }
+              ]
+            },
+            {
+              "name": "reset password",
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "email",
+                      "value": "alfianyulianto@gmail.com",
+                      "type": "text",
+                      "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                    },
+                    {
+                      "key": "token",
+                      "value": "61d33592-d930-471b-a259-c7f78a346d4a",
+                      "type": "text",
+                      "uuid": "70c56222-e8d8-4041-9901-96690c3cd3be"
+                    },
+                    {
+                      "key": "new_password",
+                      "value": "rahasia1234",
+                      "type": "text",
+                      "uuid": "01f70217-72c2-44ec-8557-fda9b83ca847"
+                    },
+                    {
+                      "key": "confirm_new_password",
+                      "value": "rahasia1234",
+                      "type": "text",
+                      "uuid": "c482d3ba-2343-4a51-a1b8-d4a5cda772d4"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/auth/reset-password",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "reset-password"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "reset password",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "email",
+                          "value": "alfianyulianto36@gmail.com",
+                          "type": "text",
+                          "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                        },
+                        {
+                          "key": "token",
+                          "value": "61d33592-d930-471b-a259-c7f78a346d4a",
+                          "type": "text",
+                          "uuid": "70c56222-e8d8-4041-9901-96690c3cd3be"
+                        },
+                        {
+                          "key": "new_password",
+                          "value": "rahasia1234",
+                          "type": "text",
+                          "uuid": "01f70217-72c2-44ec-8557-fda9b83ca847"
+                        },
+                        {
+                          "key": "confirm_new_password",
+                          "value": "rahasia1234",
+                          "type": "text",
+                          "uuid": "c482d3ba-2343-4a51-a1b8-d4a5cda772d4"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/reset-password",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "reset-password"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "51"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"33-J7UmuoXT9zR9Ox0YFEY5poP4h4s\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 15:38:00 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Password has been reset successfully.\"\n}"
+                },
+                {
+                  "name": "validation error",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "email",
+                          "value": "",
+                          "type": "text",
+                          "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                        },
+                        {
+                          "key": "token",
+                          "value": "",
+                          "type": "text",
+                          "uuid": "70c56222-e8d8-4041-9901-96690c3cd3be"
+                        },
+                        {
+                          "key": "new_password",
+                          "value": "rahasia123",
+                          "type": "text",
+                          "uuid": "01f70217-72c2-44ec-8557-fda9b83ca847"
+                        },
+                        {
+                          "key": "confirm_new_password",
+                          "value": "rahasia123",
+                          "type": "text",
+                          "uuid": "c482d3ba-2343-4a51-a1b8-d4a5cda772d4"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/reset-password",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "reset-password"
+                      ]
+                    }
+                  },
+                  "status": "Bad Request",
+                  "code": 400,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "189"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"bd-QWblOnvlmQ7JpZUvUtvbwdzF914\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 15:24:05 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Validation error\",\n    \"errors\": {\n        \"email\": [\n            \"Invalid email address\",\n            \"Too small: expected string to have >=1 characters\"\n        ],\n        \"token\": [\n            \"Too small: expected string to have >=1 characters\"\n        ]\n    }\n}"
+                },
+                {
+                  "name": "failed",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "email",
+                          "value": "alfianyulianto36@gmail.com",
+                          "type": "text",
+                          "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                        },
+                        {
+                          "key": "token",
+                          "value": "50b6d55c-36fe-4cee-a2eb-eff5c489c991",
+                          "type": "text",
+                          "uuid": "70c56222-e8d8-4041-9901-96690c3cd3be"
+                        },
+                        {
+                          "key": "new_password",
+                          "value": "rahasia123",
+                          "type": "text",
+                          "uuid": "01f70217-72c2-44ec-8557-fda9b83ca847"
+                        },
+                        {
+                          "key": "confirm_new_password",
+                          "value": "rahasia123",
+                          "type": "text",
+                          "uuid": "c482d3ba-2343-4a51-a1b8-d4a5cda772d4"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/reset-password",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "reset-password"
+                      ]
+                    }
+                  },
+                  "status": "Not Found",
+                  "code": 404,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "82"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"52-rY3M43HxELkMKdsXFEffTLWunMg\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 15:23:27 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Token invalid or expired. Please try again later\"\n}"
+                }
+              ]
+            },
+            {
+              "name": "refresh token",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "exec": [
+                      "var jsonData = pm.response.json();\r",
+                      "pm.environment.set(\"token\", jsonData.data.access_token);\r",
+                      "pm.environment.set(\"refresh_token\", jsonData.data.refresh_token);\r",
+                      ""
+                    ],
+                    "type": "text/javascript",
+                    "packages": {},
+                    "requests": {}
+                  }
+                }
+              ],
+              "request": {
+                "auth": {
+                  "type": "noauth"
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "multipart/form-data",
+                    "type": "text",
+                    "disabled": true
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "refresh_token",
+                      "value": "{{refresh_token}}",
+                      "type": "text",
+                      "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/auth/refresh-token",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "refresh-token"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "refresh token",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "refresh_token",
+                          "value": "{{refresh_token}}",
+                          "type": "text",
+                          "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/refresh-token",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "refresh-token"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "1395"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"573-HUQSKuKdpX8Hz98CNDkYLJVM07U\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 15:39:57 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [
+                    {
+                      "expires": "Invalid Date",
+                      "domain": "",
+                      "path": ""
+                    }
+                  ],
+                  "body": "{\n    \"message\": \"Success refresh token\",\n    \"data\": {\n        \"access_token\": \"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImZjZGMwMmZkLWZiOGUtNGY4OC1iZWQ0LTI1ZDA5MmQ3ZDE0OSIsInJvbGUiOiJVc2VyIiwiand0aWQiOiI1NjIxYmZhNC0xZmIwLTRhZTItYjE2Ny1hYTc0NDEwZjZkMjMiLCJ0eXBlIjoiYWNjZXNzX3Rva2VuIiwiaWF0IjoxNzczNjc1NTk3LCJleHAiOjE3NzM2NzkxOTcsImp0aSI6IjU2MjFiZmE0LTFmYjAtNGFlMi1iMTY3LWFhNzQ0MTBmNmQyMyJ9.S0ptWHRKbnnyznVRFBRSBUBM0VQAzeZk0xOYS6HBg5dmMUAaNm4Y-vjbffniKC3d8U-2F2KBJcmQ11kiHL55PjZYJ5_OQozFAR4HHP1vHEVlbISNO0qr_v7U11qfF77OguJQkBD7tYbFKkbjVIaDV58TBVXoqRompFuuO8sIIK7RdcXfuf8vYtbdgLnL-7iOG72Hvk1rrJg5P0h57W7F-cDebGsMtPTjUK2ZSme0ZtDGaWNNAs1TRntmPwTmqXVMr1JLxOaha1yPfrJFyS6vA_9IWeOpJIL1Puifd0NSRmdQjK5NfDSl4fH9q6g4DGyGrlsyME6ZuN8F-eVhIfMg1w\",\n        \"refresh_token\": \"eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImZjZGMwMmZkLWZiOGUtNGY4OC1iZWQ0LTI1ZDA5MmQ3ZDE0OSIsInJvbGUiOiJVc2VyIiwiand0aWQiOiI1NjIxYmZhNC0xZmIwLTRhZTItYjE2Ny1hYTc0NDEwZjZkMjMiLCJ0eXBlIjoicmVmcmVzaF90b2tlbiIsImlhdCI6MTc3MzY3NTU5NywiZXhwIjoxNzc0MjgwMzk3LCJqdGkiOiI1NjIxYmZhNC0xZmIwLTRhZTItYjE2Ny1hYTc0NDEwZjZkMjMifQ.BaltvIQSdiexNK2K0ONX_nLQ6QytoBWaNF6c6DaAvv8LwAklO3xJecRm8v5fGF0z4kwxhg36V5yuGoMhoCds5w9vmBHK5AcXOJKCu26kkcVb3wSLwzTNTty7RCLx4Is8eo9euDeOym0kgewI1DrBpP6S3wn7-W1JxTDFZVbseVcl-OOE7h7GZYDGB5OXwz3SKP5mzkLgSZS-bNKFB-WIVxRD_BjKCwhpGrC7BiXBzVrj_wGQl4MMmps-WTi0OLmEoQLgNdxMNGZIK1fQ4DLn680unQvwsTNrGUzReU-PXLucc8fwFiCu9AeYBcbekIjeRykjbiThyS_bjhnLP4z56g\"\n    }\n}"
+                },
+                {
+                  "name": "validation error",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "refresh_token",
+                          "value": "{{refresh_token}}",
+                          "type": "text",
+                          "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e",
+                          "disabled": true
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/refresh-token",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "refresh-token"
+                      ]
+                    }
+                  },
+                  "status": "Bad Request",
+                  "code": 400,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "106"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"6a-jBu9qVT90ncW88ADkYy9pwhKYqs\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 15:38:28 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Validation error\",\n    \"errors\": {\n        \"_global\": [\n            \"Invalid input: expected object, received undefined\"\n        ]\n    }\n}"
+                },
+                {
+                  "name": "failed",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "refresh_token",
+                          "value": "{{refresh_token}}",
+                          "type": "text",
+                          "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/refresh-token",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "refresh-token"
+                      ]
+                    }
+                  },
+                  "status": "Unauthorized",
+                  "code": 401,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "69"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"45-L5sdxymdVkA5v3zWXeCPgdcz38E\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 15:39:31 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Refresh token invalid or expired\"\n}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Account",
+          "item": [
+            {
+              "name": "current",
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/auth/current",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "current"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "current",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/current",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "current"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "404"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"194-bu9oQvf8GjYO7sFhbM14WqzM7Uo\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 15:41:21 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"success get current user\",\n    \"data\": {\n        \"id\": \"ef5bc9fc-afcd-45a4-911a-f88d099f42da\",\n        \"name\": \"Alfian Yulianto\",\n        \"email\": \"alfianyulianto36@gmail.com\",\n        \"email_verified_at\": null,\n        \"avatar\": null,\n        \"phone\": null,\n        \"is_active\": true,\n        \"last_login_at\": null,\n        \"role\": \"User\",\n        \"created_at\": \"2026-03-18 21:07:43\",\n        \"updated_at\": \"2026-03-18 21:07:43\",\n        \"deleted_at\": null\n    }\n}"
+                }
+              ]
+            },
+            {
+              "name": "logout",
+              "request": {
+                "method": "POST",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/auth/logout",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "logout"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "logout",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [],
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/logout",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "logout"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "33"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"21-PKATprTRwpKO/dAJf3mvDH+Wo6c\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Mon, 16 Mar 2026 15:41:39 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"success logout user\"\n}"
+                }
+              ]
+            },
+            {
+              "name": "update",
+              "request": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "multipart/form-data",
+                    "type": "text",
+                    "disabled": true
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "name",
+                      "value": "Alfian",
+                      "type": "text",
+                      "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                    },
+                    {
+                      "key": "email",
+                      "value": "alfianyulianto36@gmail.com",
+                      "type": "text",
+                      "uuid": "38252278-e201-4326-b391-c1421ac5489b"
+                    },
+                    {
+                      "key": "password",
+                      "value": "rahasia",
+                      "type": "text",
+                      "uuid": "0cd7c93e-4691-4658-b19e-b26f0a6844e3"
+                    },
+                    {
+                      "key": "confirm_password",
+                      "value": "rahasia",
+                      "type": "text",
+                      "uuid": "9bac82a9-5a88-4c1a-9c66-b8d4a2e9e6ba"
+                    },
+                    {
+                      "key": "avatar",
+                      "type": "file",
+                      "uuid": "29b30038-09ff-4de7-8c92-f4643da01df4",
+                      "src": "/C:/Users/MSI GF/OneDrive/Documents/6mb.jpg"
+                    },
+                    {
+                      "key": "phone",
+                      "value": "081217432366",
+                      "type": "text",
+                      "uuid": "2ecc4133-bd6a-4d97-9bd3-afe8e8b39622"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/auth/current",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "current"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "update",
+                  "originalRequest": {
+                    "method": "PATCH",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "name",
+                          "value": "Alfian",
+                          "type": "text",
+                          "uuid": "bd005808-ef37-404b-bb2c-3ee08524910e"
+                        },
+                        {
+                          "key": "email",
+                          "value": "alfianyulianto36@gmail.com",
+                          "type": "text",
+                          "uuid": "38252278-e201-4326-b391-c1421ac5489b"
+                        },
+                        {
+                          "key": "password",
+                          "value": "rahasia1234",
+                          "type": "text",
+                          "uuid": "0cd7c93e-4691-4658-b19e-b26f0a6844e3"
+                        },
+                        {
+                          "key": "confirm_password",
+                          "value": "rahasia1234",
+                          "type": "text",
+                          "uuid": "9bac82a9-5a88-4c1a-9c66-b8d4a2e9e6ba"
+                        },
+                        {
+                          "key": "avatar",
+                          "type": "file",
+                          "uuid": "29b30038-09ff-4de7-8c92-f4643da01df4",
+                          "src": "/C:/Users/MSI GF/OneDrive/Documents/avatar.jpg"
+                        },
+                        {
+                          "key": "phone",
+                          "value": "081217432366",
+                          "type": "text",
+                          "uuid": "2ecc4133-bd6a-4d97-9bd3-afe8e8b39622"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/current",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "current"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "409"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"199-60yeJAjcnDUBxsxS/q4aYicoMPQ\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 17 Mar 2026 04:56:19 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [
+                    {
+                      "expires": "Invalid Date",
+                      "domain": "",
+                      "path": ""
+                    }
+                  ],
+                  "body": "{\n    \"message\": \"success update current user\",\n    \"data\": {\n        \"id\": \"ef5bc9fc-afcd-45a4-911a-f88d099f42da\",\n        \"name\": \"Alfian\",\n        \"email\": \"alfianyulianto36@gmail.com\",\n        \"email_verified_at\": null,\n        \"avatar\": \"http://127.0.0.1:3000/uploads/user/1773723378902.jpg\",\n        \"phone\": \"081217432366\",\n        \"is_active\": true,\n        \"last_login_at\": null,\n        \"role\": \"User\",\n        \"created_at\": \"2026-03-17T04:49:16.000Z\",\n        \"updated_at\": \"2026-03-17T04:56:19.129Z\",\n        \"deleted_at\": null\n    }\n}"
+                },
+                {
+                  "name": "validation error",
+                  "originalRequest": {
+                    "method": "PATCH",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "formdata",
+                      "formdata": [
+                        {
+                          "key": "password",
+                          "value": "rahasia123",
+                          "type": "text",
+                          "uuid": "0cd7c93e-4691-4658-b19e-b26f0a6844e3"
+                        },
+                        {
+                          "key": "confirm_password",
+                          "value": "rahasia123",
+                          "type": "text",
+                          "uuid": "9bac82a9-5a88-4c1a-9c66-b8d4a2e9e6ba"
+                        },
+                        {
+                          "key": "phone",
+                          "value": "081217432366",
+                          "type": "text",
+                          "uuid": "2ecc4133-bd6a-4d97-9bd3-afe8e8b39622"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/current",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "current"
+                      ]
+                    }
+                  },
+                  "status": "Bad Request",
+                  "code": 400,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "166"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"a6-zQWcqLCqxXUjKx091HwskLjII9o\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 17 Mar 2026 04:54:38 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Validation Error\",\n    \"errors\": {\n        \"name\": [\n            \"Invalid input: expected string, received undefined\"\n        ],\n        \"email\": [\n            \"Invalid input: expected string, received undefined\"\n        ]\n    }\n}"
+                }
+              ]
+            },
+            {
+              "name": "update password",
+              "request": {
+                "method": "PATCH",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "multipart/form-data",
+                    "type": "text",
+                    "disabled": true
+                  }
+                ],
+                "body": {
+                  "mode": "urlencoded",
+                  "urlencoded": [
+                    {
+                      "key": "current_password",
+                      "value": "rahasia123",
+                      "type": "text",
+                      "uuid": "418d48db-1fb5-46bd-b5b2-b3a1bf8d2295"
+                    },
+                    {
+                      "key": "new_password",
+                      "value": "rahasia12345",
+                      "type": "text",
+                      "uuid": "2225a39e-04ba-4ecc-aeef-02a7d0d4defa"
+                    },
+                    {
+                      "key": "confirm_new_password",
+                      "value": "rahasia12345",
+                      "type": "text",
+                      "uuid": "996b610d-caaa-47a3-9cae-bcc4a63667ba"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/auth/update-password",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "auth",
+                    "update-password"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "update password",
+                  "originalRequest": {
+                    "method": "PATCH",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "urlencoded",
+                      "urlencoded": [
+                        {
+                          "key": "current_password",
+                          "value": "rahasia1234",
+                          "type": "text",
+                          "uuid": "418d48db-1fb5-46bd-b5b2-b3a1bf8d2295"
+                        },
+                        {
+                          "key": "new_password",
+                          "value": "rahasia12345",
+                          "type": "text",
+                          "uuid": "2225a39e-04ba-4ecc-aeef-02a7d0d4defa"
+                        },
+                        {
+                          "key": "confirm_new_password",
+                          "value": "rahasia12345",
+                          "type": "text",
+                          "uuid": "996b610d-caaa-47a3-9cae-bcc4a63667ba"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/update-password",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "update-password"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "418"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"1a2-oSsxLz6GdeEGWr9EyUK9FTs8Q8Q\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 17 Mar 2026 05:35:02 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [
+                    {
+                      "expires": "Invalid Date",
+                      "domain": "",
+                      "path": ""
+                    }
+                  ],
+                  "body": "{\n    \"message\": \"success update current user password\",\n    \"data\": {\n        \"id\": \"cee15b99-833d-432a-b230-044807962985\",\n        \"name\": \"Alfian\",\n        \"email\": \"alfianyulianto36@gmail.com\",\n        \"email_verified_at\": null,\n        \"avatar\": \"http://127.0.0.1:3000/uploads/user/1773723378902.jpg\",\n        \"phone\": \"081217432366\",\n        \"is_active\": true,\n        \"last_login_at\": null,\n        \"role\": \"User\",\n        \"created_at\": \"2026-03-17T04:49:16.000Z\",\n        \"updated_at\": \"2026-03-17T05:35:02.819Z\",\n        \"deleted_at\": null\n    }\n}"
+                },
+                {
+                  "name": "validation error",
+                  "originalRequest": {
+                    "method": "PATCH",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "urlencoded",
+                      "urlencoded": [
+                        {
+                          "key": "current_password",
+                          "value": "rahasia12345",
+                          "type": "text",
+                          "uuid": "418d48db-1fb5-46bd-b5b2-b3a1bf8d2295"
+                        },
+                        {
+                          "key": "new_password",
+                          "value": "rahasia12345",
+                          "type": "text",
+                          "uuid": "2225a39e-04ba-4ecc-aeef-02a7d0d4defa"
+                        },
+                        {
+                          "key": "confirm_new_password",
+                          "value": "rahasia12344",
+                          "type": "text",
+                          "uuid": "996b610d-caaa-47a3-9cae-bcc4a63667ba"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/update-password",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "update-password"
+                      ]
+                    }
+                  },
+                  "status": "Bad Request",
+                  "code": 400,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "178"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"b2-4QJMoBFL87+u2R6wIkh6LkgtqNA\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Tue, 17 Mar 2026 05:34:10 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Validation Error\",\n    \"errors\": {\n        \"new_password\": [\n            \"new password not same with old password\"\n        ],\n        \"confirm_new_password\": [\n            \"new password and confirm new password do not match\"\n        ]\n    }\n}"
+                },
+                {
+                  "name": "failed",
+                  "originalRequest": {
+                    "method": "PATCH",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "multipart/form-data",
+                        "type": "text",
+                        "disabled": true
+                      }
+                    ],
+                    "body": {
+                      "mode": "urlencoded",
+                      "urlencoded": [
+                        {
+                          "key": "current_password",
+                          "value": "rahasia1234",
+                          "type": "text",
+                          "uuid": "418d48db-1fb5-46bd-b5b2-b3a1bf8d2295"
+                        },
+                        {
+                          "key": "new_password",
+                          "value": "rahasia12345",
+                          "type": "text",
+                          "uuid": "2225a39e-04ba-4ecc-aeef-02a7d0d4defa"
+                        },
+                        {
+                          "key": "confirm_new_password",
+                          "value": "rahasia12345",
+                          "type": "text",
+                          "uuid": "996b610d-caaa-47a3-9cae-bcc4a63667ba"
+                        }
+                      ]
+                    },
+                    "url": {
+                      "raw": "http://localhost:3000/api/auth/update-password",
+                      "protocol": "http",
+                      "host": [
+                        "localhost"
+                      ],
+                      "port": "3000",
+                      "path": [
+                        "api",
+                        "auth",
+                        "update-password"
+                      ]
+                    }
+                  },
+                  "status": "Unprocessable Entity",
+                  "code": 422,
+                  "_postman_previewlanguage": "json",
+                  "header": [
+                    {
+                      "key": "X-Powered-By",
+                      "value": "Express"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json",
+                      "description": "",
+                      "type": "text"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "43"
+                    },
+                    {
+                      "key": "ETag",
+                      "value": "W/\"2b-hVDlHkFnf8Z8GrSVDfb+SmzQ58s\""
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Sat, 04 Apr 2026 17:09:43 GMT"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=5"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"message\": \"Current password is incorrect\"\n}"
+                }
+              ]
+            }
+          ],
+          "auth": {
+            "type": "bearer",
+            "bearer": [
+              {
+                "key": "token",
+                "value": "{{token}}",
+                "type": "string"
+              }
+            ]
+          },
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {},
+                "exec": [
+                  ""
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {},
+                "exec": [
+                  ""
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "auth": {
+        "type": "noauth"
+      },
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {},
+            "exec": [
+              ""
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {},
+            "exec": [
+              ""
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "User",
+      "item": [
+        {
+          "name": "search",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "multipart/form-data",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/api/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users"
+              ],
+              "query": [
+                {
+                  "key": "search",
+                  "value": "",
+                  "disabled": true
+                },
+                {
+                  "key": "is_active",
+                  "value": "true",
+                  "description": "e.g: true | false",
+                  "disabled": true
+                },
+                {
+                  "key": "role",
+                  "value": null,
+                  "description": "e.g: Admin | User",
+                  "disabled": true
+                },
+                {
+                  "key": "order_by",
+                  "value": null,
+                  "description": "e.g: asc | desc",
+                  "disabled": true
+                },
+                {
+                  "key": "order_direction",
+                  "value": null,
+                  "description": "e.g: name | email | created_at | phone",
+                  "disabled": true
+                },
+                {
+                  "key": "page",
+                  "value": null,
+                  "description": "default 1",
+                  "disabled": true
+                },
+                {
+                  "key": "per_page",
+                  "value": "",
+                  "description": "default 10",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "search",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "multipart/form-data",
+                    "type": "text",
+                    "disabled": true
+                  }
+                ],
+                "url": {
+                  "raw": "http://localhost:3000/api/users",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users"
+                  ],
+                  "query": [
+                    {
+                      "key": "search",
+                      "value": "",
+                      "disabled": true
+                    },
+                    {
+                      "key": "is_active",
+                      "value": "true",
+                      "description": "e.g: true | false",
+                      "disabled": true
+                    },
+                    {
+                      "key": "role",
+                      "value": null,
+                      "description": "e.g: Admin | User",
+                      "disabled": true
+                    },
+                    {
+                      "key": "order_by",
+                      "value": null,
+                      "description": "e.g: asc | desc",
+                      "disabled": true
+                    },
+                    {
+                      "key": "order_direction",
+                      "value": null,
+                      "description": "e.g: name | email | created_at | phone",
+                      "disabled": true
+                    },
+                    {
+                      "key": "page",
+                      "value": null,
+                      "description": "default 1",
+                      "disabled": true
+                    },
+                    {
+                      "key": "per_page",
+                      "value": "",
+                      "description": "default 10",
+                      "disabled": true
+                    }
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json",
+                  "description": "",
+                  "type": "text"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "461"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"1cd-ThJDUe2Ov3DJg+EyyRMKU5I5zS0\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 26 Mar 2026 14:20:27 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Success search user\",\n    \"data\": [\n        {\n            \"id\": \"1e7b639b-5293-4a0e-be93-d540adf092e8\",\n            \"name\": \"Budi Doremi\",\n            \"email\": \"budidoremi@gmail.com\",\n            \"email_verified_at\": null,\n            \"avatar\": null,\n            \"phone\": null,\n            \"is_active\": true,\n            \"last_login_at\": null,\n            \"role\": \"User\",\n            \"created_at\": \"2026-04-04 17:11:12\",\n            \"updated_at\": \"2026-04-04 17:11:12\",\n            \"deleted_at\": null\n        },\n        {\n            \"id\": \"ef5bc9fc-afcd-45a4-911a-f88d099f42da\",\n            \"name\": \"Alfian\",\n            \"email\": \"alfianyulianto36@gmail.com\",\n            \"email_verified_at\": null,\n            \"avatar\": \"http://127.0.0.1:3000/uploads/user/1775298970794.jpg\",\n            \"phone\": \"081217432366\",\n            \"is_active\": true,\n            \"last_login_at\": null,\n            \"role\": \"User\",\n            \"created_at\": \"2026-04-02 17:37:03\",\n            \"updated_at\": \"2026-04-04 17:36:10\",\n            \"deleted_at\": null\n        }\n    ],\n    \"pagination\": {\n        \"current_page\": 1,\n        \"per_page\": 10,\n        \"total_item\": 2,\n        \"total_page\": 1,\n        \"has_next\": false,\n        \"has_prev\": false\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "get",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "multipart/form-data",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:3000/api/users/ef5bc9fc-afcd-45a4-911a-f88d099f42da",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "ef5bc9fc-afcd-45a4-911a-f88d099f42da"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "get",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "multipart/form-data",
+                    "type": "text",
+                    "disabled": true
+                  }
+                ],
+                "url": {
+                  "raw": "http://localhost:3000/api/users/ef5bc9fc-afcd-45a4-911a-f88d099f42da",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users",
+                    "ef5bc9fc-afcd-45a4-911a-f88d099f42da"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json",
+                  "description": "",
+                  "type": "text"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "341"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"155-jIF+MwQrtk/I93/+Dp3UIqwTb9A\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 26 Mar 2026 14:19:43 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [
+                {
+                  "expires": "Invalid Date",
+                  "domain": "",
+                  "path": ""
+                }
+              ],
+              "body": "{\n    \"message\": \"Success getting user\",\n    \"data\": {\n        \"id\": \"ef5bc9fc-afcd-45a4-911a-f88d099f42da\",\n        \"name\": \"Alfian Yulianto\",\n        \"email\": \"alfianyulianto36@gmail.com\",\n        \"email_verified_at\": null,\n        \"avatar\": null,\n        \"phone\": null,\n        \"is_active\": true,\n        \"last_login_at\": null,\n        \"role\": \"User\",\n        \"created_at\": \"2026-04-02 17:37:03\",\n        \"updated_at\": \"2026-04-02 18:07:47\",\n        \"deleted_at\": null\n    }\n}"
+            },
+            {
+              "name": "not found",
+              "originalRequest": {
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "multipart/form-data",
+                    "type": "text",
+                    "disabled": true
+                  }
+                ],
+                "url": {
+                  "raw": "http://localhost:3000/api/users/8c7fac1a-8684-496a-ad4b-9f7a8605eced",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users",
+                    "8c7fac1a-8684-496a-ad4b-9f7a8605eced"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json",
+                  "description": "",
+                  "type": "text"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "28"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"1c-ZEVVcvtFhxKX/QUvVKqKxwGbbNA\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 26 Mar 2026 14:19:59 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [
+                {
+                  "expires": "Invalid Date",
+                  "domain": "",
+                  "path": ""
+                }
+              ],
+              "body": "{\n    \"message\": \"User not found\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "create",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "multipart/form-data",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "Budi Doremi",
+                  "type": "text",
+                  "uuid": "6e54d4ed-ebe5-471a-b8ce-9d8975117898"
+                },
+                {
+                  "key": "email",
+                  "value": "budidoremi@example.com",
+                  "type": "text",
+                  "uuid": "c70c773d-cdda-449b-ad6a-cf0e50cfa0a0"
+                },
+                {
+                  "key": "avatar",
+                  "type": "file",
+                  "uuid": "c8760433-b5de-410a-a082-692d079c8221",
+                  "src": "/C:/Users/MSI GF/OneDrive/Documents/avatar-1.png"
+                },
+                {
+                  "key": "phone",
+                  "value": "(271) 981571",
+                  "type": "text",
+                  "uuid": "1ef4b821-d2fd-4b63-a5b4-94d7667a205f"
+                },
+                {
+                  "key": "is_active",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "a30ed85b-a8fb-4c39-893f-98706d4be946"
+                },
+                {
+                  "key": "role",
+                  "value": "User",
+                  "type": "text",
+                  "uuid": "0c3b937e-c9e8-40a2-97cb-99932f95fb58"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "create",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "multipart/form-data",
+                    "type": "text",
+                    "disabled": true
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "name",
+                      "value": "Budi Doremi",
+                      "type": "text",
+                      "uuid": "6e54d4ed-ebe5-471a-b8ce-9d8975117898"
+                    },
+                    {
+                      "key": "email",
+                      "value": "budidoremi@gmail.com",
+                      "type": "text",
+                      "uuid": "c70c773d-cdda-449b-ad6a-cf0e50cfa0a0"
+                    },
+                    {
+                      "key": "avatar",
+                      "type": "file",
+                      "uuid": "c8760433-b5de-410a-a082-692d079c8221",
+                      "src": "/C:/Users/MSI GF/OneDrive/Documents/avatar-1.png"
+                    },
+                    {
+                      "key": "phone",
+                      "value": "(271) 981571",
+                      "type": "text",
+                      "uuid": "1ef4b821-d2fd-4b63-a5b4-94d7667a205f"
+                    },
+                    {
+                      "key": "is_active",
+                      "value": "true",
+                      "type": "text",
+                      "uuid": "a30ed85b-a8fb-4c39-893f-98706d4be946"
+                    },
+                    {
+                      "key": "role",
+                      "value": "User",
+                      "type": "text",
+                      "uuid": "0c3b937e-c9e8-40a2-97cb-99932f95fb58"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/users",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json",
+                  "description": "",
+                  "type": "text"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "386"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"182-XLIg0UBqILO1j0D4GFC3pQoHfjw\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 26 Mar 2026 14:44:23 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [
+                {
+                  "expires": "Invalid Date",
+                  "domain": "",
+                  "path": ""
+                }
+              ],
+              "body": "{\n    \"message\": \"Success create new user\",\n    \"data\": {\n        \"id\": \"1e7b639b-5293-4a0e-be93-d540adf092e8\",\n        \"name\": \"Budi Doremi\",\n        \"email\": \"budidoremi@gmail.com\",\n        \"email_verified_at\": null,\n        \"avatar\": null,\n        \"phone\": \"(271) 981571\",\n        \"is_active\": true,\n        \"last_login_at\": null,\n        \"role\": \"User\",\n        \"created_at\": \"2026-04-04 17:11:12\",\n        \"updated_at\": \"2026-04-04 17:11:12\",\n        \"deleted_at\": null\n    }\n}"
+            },
+            {
+              "name": "validation error",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "multipart/form-data",
+                    "type": "text",
+                    "disabled": true
+                  }
+                ],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "name",
+                      "value": "Budi Doremi",
+                      "type": "text",
+                      "uuid": "6e54d4ed-ebe5-471a-b8ce-9d8975117898"
+                    },
+                    {
+                      "key": "email",
+                      "value": "",
+                      "type": "text",
+                      "uuid": "c70c773d-cdda-449b-ad6a-cf0e50cfa0a0"
+                    },
+                    {
+                      "key": "avatar",
+                      "type": "file",
+                      "uuid": "c8760433-b5de-410a-a082-692d079c8221",
+                      "src": "/C:/Users/MSI GF/OneDrive/Documents/avatar-1.png"
+                    },
+                    {
+                      "key": "phone",
+                      "value": "(271) 981571",
+                      "type": "text",
+                      "uuid": "1ef4b821-d2fd-4b63-a5b4-94d7667a205f"
+                    },
+                    {
+                      "key": "is_active",
+                      "value": "true",
+                      "type": "text",
+                      "uuid": "a30ed85b-a8fb-4c39-893f-98706d4be946"
+                    },
+                    {
+                      "key": "role",
+                      "value": "User",
+                      "type": "text",
+                      "uuid": "0c3b937e-c9e8-40a2-97cb-99932f95fb58"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/users",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users"
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json",
+                  "description": "",
+                  "type": "text"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "127"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"7f-Oc5dbQAaXyypDRsdx9fK40ShJAE\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 26 Mar 2026 14:48:36 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Validation error\",\n    \"errors\": {\n        \"email\": [\n            \"Invalid email address\",\n            \"Too small: expected string to have >=1 characters\"\n        ]\n    }\n}"
+            }
+          ]
+        },
+        {
+          "name": "update",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "Alfian",
+                  "type": "text",
+                  "uuid": "d0243dfe-b8a9-486f-ad53-79d4269b77dc"
+                },
+                {
+                  "key": "email",
+                  "value": "alfianyulianto36@gmail.com",
+                  "type": "text",
+                  "uuid": "ce4da01d-fe3c-4716-9292-4fd5f953d0ee"
+                },
+                {
+                  "key": "password",
+                  "value": "rahasia123",
+                  "type": "text",
+                  "uuid": "b50769a3-5875-4d37-86ac-38222d5927d4"
+                },
+                {
+                  "key": "confirm_password",
+                  "value": "rahasia123",
+                  "type": "text",
+                  "uuid": "cda0038a-9b7a-4ecf-9492-e9998b3458e8"
+                },
+                {
+                  "key": "avatar",
+                  "type": "file",
+                  "uuid": "97887a82-a026-4b27-995f-fbc840b0b6b4",
+                  "src": "/C:/Users/MSI GF/OneDrive/Documents/avatar.jpg"
+                },
+                {
+                  "key": "phone",
+                  "value": "081217432366",
+                  "type": "text",
+                  "uuid": "75ceb362-ab3e-4af7-a6cd-d280bf35dcc3"
+                },
+                {
+                  "key": "is_active",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "45b3f9c7-601a-46d0-ab98-cb7dc1eb4fc1"
+                },
+                {
+                  "key": "role",
+                  "value": "User",
+                  "type": "text",
+                  "uuid": "f1a99f6e-d196-44a0-a1ec-fed7242c4786"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/users/ef5bc9fc-afcd-45a4-911a-f88d099f42da",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "ef5bc9fc-afcd-45a4-911a-f88d099f42da"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "update",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "name",
+                      "value": "Alfian",
+                      "type": "text",
+                      "uuid": "d0243dfe-b8a9-486f-ad53-79d4269b77dc"
+                    },
+                    {
+                      "key": "email",
+                      "value": "alfianyulianto36@gmail.com",
+                      "type": "text",
+                      "uuid": "ce4da01d-fe3c-4716-9292-4fd5f953d0ee"
+                    },
+                    {
+                      "key": "password",
+                      "value": "rahasia123",
+                      "type": "text",
+                      "uuid": "b50769a3-5875-4d37-86ac-38222d5927d4"
+                    },
+                    {
+                      "key": "confirm_password",
+                      "value": "rahasia123",
+                      "type": "text",
+                      "uuid": "cda0038a-9b7a-4ecf-9492-e9998b3458e8"
+                    },
+                    {
+                      "key": "avatar",
+                      "type": "file",
+                      "uuid": "97887a82-a026-4b27-995f-fbc840b0b6b4",
+                      "src": "/C:/Users/MSI GF/OneDrive/Documents/avatar.jpg"
+                    },
+                    {
+                      "key": "phone",
+                      "value": "081217432366",
+                      "type": "text",
+                      "uuid": "75ceb362-ab3e-4af7-a6cd-d280bf35dcc3"
+                    },
+                    {
+                      "key": "is_active",
+                      "value": "true",
+                      "type": "text",
+                      "uuid": "45b3f9c7-601a-46d0-ab98-cb7dc1eb4fc1"
+                    },
+                    {
+                      "key": "role",
+                      "value": "User",
+                      "type": "text",
+                      "uuid": "f1a99f6e-d196-44a0-a1ec-fed7242c4786"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/users/ef5bc9fc-afcd-45a4-911a-f88d099f42da",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users",
+                    "ef5bc9fc-afcd-45a4-911a-f88d099f42da"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json",
+                  "description": "",
+                  "type": "text"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "391"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"187-kQyekpazRvLL1cCW5rAI9LruWe4\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Sat, 04 Apr 2026 10:27:24 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [
+                {
+                  "expires": "Invalid Date",
+                  "domain": "",
+                  "path": ""
+                }
+              ],
+              "body": "{\n    \"message\": \"Success update user\",\n    \"data\": {\n        \"id\": \"ef5bc9fc-afcd-45a4-911a-f88d099f42da\",\n        \"name\": \"Alfian\",\n        \"email\": \"alfianyulianto36@gmail.com\",\n        \"email_verified_at\": null,\n        \"avatar\": \"http://127.0.0.1:3000/uploads/user/1775298444235.jpg\",\n        \"phone\": \"081217432366\",\n        \"is_active\": true,\n        \"last_login_at\": null,\n        \"role\": \"User\",\n        \"created_at\": \"2026-04-02 17:37:03\",\n        \"updated_at\": \"2026-04-04 17:27:24\",\n        \"deleted_at\": null\n    }\n}"
+            },
+            {
+              "name": "validation error",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "name",
+                      "value": "Budi Doremi Diubah",
+                      "type": "text",
+                      "uuid": "d0243dfe-b8a9-486f-ad53-79d4269b77dc"
+                    },
+                    {
+                      "key": "email",
+                      "value": "budidoremi@gmail.com",
+                      "type": "text",
+                      "uuid": "ce4da01d-fe3c-4716-9292-4fd5f953d0ee"
+                    },
+                    {
+                      "key": "password",
+                      "value": "",
+                      "type": "text",
+                      "uuid": "b50769a3-5875-4d37-86ac-38222d5927d4"
+                    },
+                    {
+                      "key": "confirm_password",
+                      "value": "",
+                      "type": "text",
+                      "uuid": "cda0038a-9b7a-4ecf-9492-e9998b3458e8"
+                    },
+                    {
+                      "key": "avatar",
+                      "type": "file",
+                      "uuid": "97887a82-a026-4b27-995f-fbc840b0b6b4",
+                      "src": "/C:/Users/MSI GF/OneDrive/Documents/avatar.jpg"
+                    },
+                    {
+                      "key": "phone",
+                      "value": "(271) 981571",
+                      "type": "text",
+                      "uuid": "75ceb362-ab3e-4af7-a6cd-d280bf35dcc3"
+                    },
+                    {
+                      "key": "is_active",
+                      "value": "true",
+                      "type": "text",
+                      "uuid": "45b3f9c7-601a-46d0-ab98-cb7dc1eb4fc1"
+                    },
+                    {
+                      "key": "role",
+                      "value": "User",
+                      "type": "text",
+                      "uuid": "f1a99f6e-d196-44a0-a1ec-fed7242c4786"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/users/4da5cd69-455c-4948-ab12-81647d9a1c33",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users",
+                    "4da5cd69-455c-4948-ab12-81647d9a1c33"
+                  ]
+                }
+              },
+              "status": "Bad Request",
+              "code": 400,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json",
+                  "description": "",
+                  "type": "text"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "231"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"e7-DCupHqZp/bKXq5EnZyFV5k52nNo\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 26 Mar 2026 14:56:29 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Validation error\",\n    \"errors\": {\n        \"password\": [\n            \"Too small: expected string to have >=6 characters\"\n        ],\n        \"confirm_password\": [\n            \"Too small: expected string to have >=6 characters\",\n            \"Confirmation is required when password is present\"\n        ]\n    }\n}"
+            },
+            {
+              "name": "not found",
+              "originalRequest": {
+                "method": "PATCH",
+                "header": [],
+                "body": {
+                  "mode": "formdata",
+                  "formdata": [
+                    {
+                      "key": "name",
+                      "value": "Budi Doremi Diubah",
+                      "type": "text",
+                      "uuid": "d0243dfe-b8a9-486f-ad53-79d4269b77dc"
+                    },
+                    {
+                      "key": "email",
+                      "value": "budidoremi@gmail.com",
+                      "type": "text",
+                      "uuid": "ce4da01d-fe3c-4716-9292-4fd5f953d0ee"
+                    },
+                    {
+                      "key": "password",
+                      "value": "rahasia",
+                      "type": "text",
+                      "uuid": "b50769a3-5875-4d37-86ac-38222d5927d4"
+                    },
+                    {
+                      "key": "confirm_password",
+                      "value": "rahasia",
+                      "type": "text",
+                      "uuid": "cda0038a-9b7a-4ecf-9492-e9998b3458e8"
+                    },
+                    {
+                      "key": "avatar",
+                      "type": "file",
+                      "uuid": "97887a82-a026-4b27-995f-fbc840b0b6b4",
+                      "src": "/C:/Users/MSI GF/OneDrive/Documents/avatar.jpg"
+                    },
+                    {
+                      "key": "phone",
+                      "value": "(271) 981571",
+                      "type": "text",
+                      "uuid": "75ceb362-ab3e-4af7-a6cd-d280bf35dcc3"
+                    },
+                    {
+                      "key": "is_active",
+                      "value": "true",
+                      "type": "text",
+                      "uuid": "45b3f9c7-601a-46d0-ab98-cb7dc1eb4fc1"
+                    },
+                    {
+                      "key": "role",
+                      "value": "User",
+                      "type": "text",
+                      "uuid": "f1a99f6e-d196-44a0-a1ec-fed7242c4786"
+                    }
+                  ]
+                },
+                "url": {
+                  "raw": "http://localhost:3000/api/users/20d3ebcd-6be5-47fa-986f-f09befc3ffc9",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users",
+                    "20d3ebcd-6be5-47fa-986f-f09befc3ffc9"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json",
+                  "description": "",
+                  "type": "text"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "28"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"1c-ZEVVcvtFhxKX/QUvVKqKxwGbbNA\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 26 Mar 2026 15:02:45 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"User not found\"\n}"
+            }
+          ]
+        },
+        {
+          "name": "delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/api/users/4da5cd69-455c-4948-ab12-81647d9a1c33",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "users",
+                "4da5cd69-455c-4948-ab12-81647d9a1c33"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "delete",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/users/4da5cd69-455c-4948-ab12-81647d9a1c33",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users",
+                    "4da5cd69-455c-4948-ab12-81647d9a1c33"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json",
+                  "description": "",
+                  "type": "text"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "33"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"21-2xy46spgoyBwSWSRRwuSigCMyDk\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 26 Mar 2026 14:52:43 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"Success delete user\"\n}"
+            },
+            {
+              "name": "not found",
+              "originalRequest": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "http://localhost:3000/api/users/4da5cd69-455c-4948-ab12-81647d9a1c33",
+                  "protocol": "http",
+                  "host": [
+                    "localhost"
+                  ],
+                  "port": "3000",
+                  "path": [
+                    "api",
+                    "users",
+                    "4da5cd69-455c-4948-ab12-81647d9a1c33"
+                  ]
+                }
+              },
+              "status": "Not Found",
+              "code": 404,
+              "_postman_previewlanguage": "json",
+              "header": [
+                {
+                  "key": "X-Powered-By",
+                  "value": "Express"
+                },
+                {
+                  "key": "Content-Type",
+                  "value": "application/json",
+                  "description": "",
+                  "type": "text"
+                },
+                {
+                  "key": "Content-Length",
+                  "value": "28"
+                },
+                {
+                  "key": "ETag",
+                  "value": "W/\"1c-ZEVVcvtFhxKX/QUvVKqKxwGbbNA\""
+                },
+                {
+                  "key": "Date",
+                  "value": "Thu, 26 Mar 2026 14:52:08 GMT"
+                },
+                {
+                  "key": "Connection",
+                  "value": "keep-alive"
+                },
+                {
+                  "key": "Keep-Alive",
+                  "value": "timeout=5"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"message\": \"User not found\"\n}"
+            }
+          ]
+        }
+      ],
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "key": "token",
+            "value": "{{token}}",
+            "type": "string"
+          }
+        ]
+      },
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {},
+            "exec": [
+              ""
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {},
+            "exec": [
+              ""
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
